@@ -1,0 +1,6 @@
+yfinance
+pandas
+dash
+plotly
+pytest
+ruff
