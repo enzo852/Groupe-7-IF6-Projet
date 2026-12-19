@@ -4,9 +4,9 @@
 Application Python permettant d'analyser et de comparer la performance de **NVIDIA (NVDA)** et **Microsoft (MSFT)** face à l'indice **S&P 500 (`^GSPC`)** sur une période d'un an, avec un dashboard interactif **Dash**.
 
 ## Équipe
-- Membre 1 : Couche données (`src/data/`)
+- Bion Leong : Couche données (`src/data/`)
 - Mathias Kozman : Analytics & tests (`src/analytics/`, `tests/`)
-- Membre 3 : Dashboard Dash, CI & documentation (`src/app/`, `.github/workflows/`)
+- Enzo Ma : Dashboard Dash, CI & documentation (`src/app/`, `.github/workflows/`)
 
 ## Installation et lancement (Linux / Codespaces)
 ```bash
