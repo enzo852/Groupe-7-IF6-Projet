@@ -6,7 +6,7 @@
 - Statut : En cours de validation
 
 ## 2. Question financière
-Comment se comportent deux leaders technologiques américains (**NVDA** et **MSFT**) par rapport à leur indice de référence commun (**S&P 500**) sur un horizon d'un an ?
+Sur un horizon d'un an, comment se comportent, par rapport à leur indice de référence commun (le S&P 500), deux géants technologiques américains au profil opposé : Microsoft (MSFT), pilier stable du secteur depuis plusieurs décennies, et NVIDIA (NVDA), leader en forte croissance mais exposé aux tensions géopolitiques et aux restrictions d'exportation ?
 
 ## 3. Actifs et sources
 - **Benchmark** : S&P 500 (`^GSPC`)
